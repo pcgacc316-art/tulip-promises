@@ -1,0 +1,11 @@
+{
+  "appId": "com.tulippromises.anbu",
+  "appName": "Tulip Promises",
+  "webDir": "dist",
+  "server": {
+    "androidScheme": "https"
+  },
+  "android": {
+    "backgroundColor": "#101522"
+  }
+}

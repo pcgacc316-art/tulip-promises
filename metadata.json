@@ -1,0 +1,6 @@
+{
+  "name": "Tulip Promises",
+  "description": "A sweet, playful, and emotional 3D one-sided love story set in a voxel tulip meadow from morning daylight to starlight.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
